@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T05:42:42.881152",
+  "timestamp": "2026-12-04T14:37:36.535097",
   "summary": {
     "total_programas": 9,
     "media_geral": 23.82375,
@@ -1712,7 +1712,7 @@
       },
       {
         "data_captura": "2026-12-04",
-        "valor_milhar": 27.7
+        "valor_milhar": 28.0
       }
     ],
     "TudoAzul": [
@@ -3816,7 +3816,7 @@
       },
       {
         "data_captura": "2026-12-04",
-        "valor_milhar": 17.7
+        "valor_milhar": 18.0
       }
     ],
     "Hotmilhas": [],
