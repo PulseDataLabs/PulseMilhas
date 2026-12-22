@@ -1,6 +1,6 @@
 window.PULSEMILHAS_PIPELINE_STATUS = {
-  "timestamp": "2026-12-21T15:30:00.403503",
-  "elapsed_seconds": 32.45150899887085,
+  "timestamp": "2026-12-21T23:30:29.531101",
+  "elapsed_seconds": 32.39805364608765,
   "status": "success",
   "summary": {
     "total": 9,
@@ -11,57 +11,57 @@ window.PULSEMILHAS_PIPELINE_STATUS = {
   "scrapers": {
     "firstclass": {
       "status": "success",
-      "elapsed_seconds": 1.7671136856079102,
+      "elapsed_seconds": 3.4786953926086426,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "itau_personnalite": {
       "status": "success",
-      "elapsed_seconds": 0.35785698890686035,
+      "elapsed_seconds": 0.26783013343811035,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "bradesco_estrelas": {
       "status": "success",
-      "elapsed_seconds": 1.2244384288787842,
+      "elapsed_seconds": 1.1016767024993896,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "livelo": {
       "status": "success",
-      "elapsed_seconds": 0.9810562133789062,
+      "elapsed_seconds": 1.9958217144012451,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "maxmilhas": {
       "status": "success",
-      "elapsed_seconds": 1.089961290359497,
+      "elapsed_seconds": 0.9533500671386719,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "cotacaomilhas": {
       "status": "success",
-      "elapsed_seconds": 2.4029152393341064,
+      "elapsed_seconds": 2.0364630222320557,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "smiles": {
       "status": "success",
-      "elapsed_seconds": 0.6367785930633545,
+      "elapsed_seconds": 0.8013753890991211,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "hotmilhas": {
       "status": "success",
-      "elapsed_seconds": 0.8531532287597656,
+      "elapsed_seconds": 0.7690291404724121,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     },
     "latam_pass": {
       "status": "success",
-      "elapsed_seconds": 31.237658262252808,
+      "elapsed_seconds": 31.358317613601685,
       "error": null,
-      "timestamp": "2026-12-21T15:30:00.403603"
+      "timestamp": "2026-12-21T23:30:29.531201"
     }
   },
   "drifts": {}
