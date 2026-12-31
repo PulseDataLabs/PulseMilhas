@@ -1,5 +1,5 @@
 window.PULSEMILHAS_DASHBOARD = {
-  "timestamp": "2026-12-30T13:44:58.344748",
+  "timestamp": "2026-12-30T22:28:06.718860",
   "summary": {
     "total_programas": 9,
     "media_geral": 23.82375,
